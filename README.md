@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=1000&pause=4000&color=36BCF7&center=true&vCenter=true&width=500&lines=Developer;Ai+Enthusiast;Cyber+Enthusiast;DevOps" alt="Titles Rotating Every 4 Seconds" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=1000&pause=4000&color=36BCF7&center=true&vCenter=true&width=500&lines=Developer;Ai+Enthusiast;Cyber+Enthusiast;Information+Security" alt="Titles Rotating Every 4 Seconds" />
 </p>
 
 ### 🛠️ Skills & Tools
